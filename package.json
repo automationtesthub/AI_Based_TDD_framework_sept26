@@ -1,0 +1,25 @@
+{
+  "name": "saucedemo-playwright-tdd",
+  "private": true,
+  "version": "1.0.0",
+  "description": "Industry-standard Playwright TypeScript TDD framework for SauceDemo login",
+  "scripts": {
+    "test": "playwright test",
+    "test:headed": "playwright test --headed",
+    "test:chrome": "playwright test --project=chromium",
+    "test:firefox": "playwright test --project=firefox",
+    "test:webkit": "playwright test --project=webkit",
+    "test:debug": "playwright test --debug",
+    "test:failed": "playwright test --last-failed",
+    "report": "playwright show-report",
+    "typecheck": "tsc --noEmit"
+  },
+  "devDependencies": {
+    "@playwright/test": "latest",
+    "@types/node": "latest",
+    "typescript": "latest"
+  },
+  "dependencies": {
+    "dotenv": "^18.0.10"
+  }
+}
