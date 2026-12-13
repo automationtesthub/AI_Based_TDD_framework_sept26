@@ -15,12 +15,23 @@ export interface LoginUiData {
   errorMessage: string;
 }
 
+export interface PurchaseFlowData {
+  username: string;
+  password: string;
+  productName: string;
+  firstName: string;
+  lastName: string;
+  postalCode: string;
+  checkoutCompleteHeader: string;
+}
+
 interface LoginTestData {
   positive: LoginCredential[];
   negative: LoginCredential[];
   ui: LoginUiData;
   validLogin: LoginCredential;
   invalidLogin: LoginCredential;
+  purchaseFlow: PurchaseFlowData;
 }
 
 export class TestDataReader {
@@ -44,5 +55,9 @@ export class TestDataReader {
 
   public static invalidLogin(): LoginCredential {
     return this.data.invalidLogin;
+  }
+
+  public static purchaseFlow(): PurchaseFlowData {
+    return this.data.purchaseFlow;
   }
 }

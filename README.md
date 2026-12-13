@@ -84,6 +84,7 @@ npm run test:webkit
 npm run test:debug
 npm run test:failed
 npm run typecheck
+npm run test:e2e
 ```
 
 Run one test or one file:

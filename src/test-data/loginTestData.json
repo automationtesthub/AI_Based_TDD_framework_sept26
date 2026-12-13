@@ -34,5 +34,14 @@
     "username": "invalid_user",
     "password": "invalid_password",
     "expectedError": "Epic sadface: Username and password do not match any user in this service"
+  },
+  "purchaseFlow": {
+    "username": "standard_user",
+    "password": "secret_sauce",
+    "productName": "Sauce Labs Backpack",
+    "firstName": "Jane",
+    "lastName": "Doe",
+    "postalCode": "12345",
+    "checkoutCompleteHeader": "Thank you for your order!"
   }
 }

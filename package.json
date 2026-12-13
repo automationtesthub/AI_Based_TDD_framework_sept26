@@ -11,6 +11,7 @@
     "test:webkit": "playwright test --project=webkit",
     "test:debug": "playwright test --debug",
     "test:failed": "playwright test --last-failed",
+    "test:e2e": "playwright test tests/login/login.spec.ts --grep \"purchase flow\"",
     "report": "playwright show-report",
     "typecheck": "tsc --noEmit"
   },
