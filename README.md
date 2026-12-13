@@ -31,8 +31,10 @@ SauceDemo_Playwright_TDD/
 │   └── config/
 │       └── environment.ts
 ├── tests/
-│   └── login/
-│       └── login.spec.ts
+│   ├── login/
+│   │   └── login.spec.ts
+│   └── purchase/
+│       └── purchase.spec.ts
 ├── test-results/
 ├── playwright-report/
 ├── .env
