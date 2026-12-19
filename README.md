@@ -1,6 +1,6 @@
 # SauceDemo Playwright TypeScript TDD Framework
 
-An industry-style Playwright TypeScript framework that automates only the SauceDemo login module. It uses Page Object Model, custom fixtures, JSON test data, lifecycle hooks, reusable utilities, and environment-based configuration.
+A Playwright TypeScript framework for SauceDemo UI flows and JSONPlaceholder API scenarios. It uses Page Object Model, custom fixtures, JSON test data, lifecycle hooks, reusable utilities, and environment-based configuration.
 
 ## Technology
 
@@ -31,8 +31,12 @@ SauceDemo_Playwright_TDD/
 │   └── config/
 │       └── environment.ts
 ├── tests/
+│   ├── api/
+│   │   └── jsonplaceholder.spec.ts
 │   ├── login/
 │   │   └── login.spec.ts
+│   ├── product/
+│   │   └── productListing.spec.ts
 │   └── purchase/
 │       └── purchase.spec.ts
 ├── test-results/
@@ -93,8 +97,11 @@ Run one test or one file:
 
 ```powershell
 npx playwright test tests/login/login.spec.ts --project=chromium
+npx playwright test tests/api/jsonplaceholder.spec.ts
 npx playwright test -g "locked-out user" --project=chromium
 ```
+
+The JSONPlaceholder API suite uses Playwright's API request fixture. Its POST, PUT, and PATCH endpoints simulate writes and do not persist changes.
 
 ## Reporting
 
@@ -112,6 +119,7 @@ Screenshots and Playwright artifacts are retained in `test-results/`; HTML outpu
 - `LoginPage.ts` owns every login locator and login-page action.
 - `testFixtures.ts` injects `LoginPage` and `BasePage` into tests.
 - `testHooks.ts` logs test lifecycle events and captures failure screenshots.
+- `jsonplaceholder.spec.ts` exercises GET, POST, PUT, and PATCH requests against JSONPlaceholder and attaches response bodies to the test report.
 - `TestDataReader.ts` loads all login scenarios from JSON.
 - `ConfigReader.ts` and `environment.ts` centralize environment configuration.
 - `login.spec.ts` contains only test intent and fixture usage; credentials and expected results come from JSON.
